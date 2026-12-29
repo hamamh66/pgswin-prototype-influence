@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite this software separately from the original PG-Swin study."
+title: "Prototype influence in hippocampal MRI segmentation"
+authors:
+  - family-names: Hamam
+    given-names: Habib
+    affiliation: Université de Moncton
+version: 1.0.0
+license: MIT
+type: software
